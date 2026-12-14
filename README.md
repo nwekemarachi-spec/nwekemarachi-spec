@@ -6,7 +6,7 @@
   <img src="https://raw.githubusercontent.com/nwekemarachi-spec/nwekemarachi-spec/main/Cybersecurity%2C%20Marketing%2C%20and%20Governance%20Banner.png" width="100%" alt="Nweke Blessing Amarachi - Cybersecurity, Marketing and Governance Banner"/>
 </p>
 
-<h1 align="center">Hi, I'm Nweke Amarachi 👋🏾</h1>
+<h1 align="center">Hi, I'm Nweke Blessing Amarachi 👋🏾</h1>
 
 <h3 align="center">
   Cybersecurity Analyst • AI Enthusiast • Tech Educator • Community Leader
